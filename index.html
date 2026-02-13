@@ -1,0 +1,529 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>💕 My Love For You 💕</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;700&family=Playfair+Display:wght@400;600&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Cute Opening Gate -->
+    <div class="opening-gate" id="openingGate">
+        <div class="gate-hearts-bg"></div>
+        <div class="gate-content">
+            <div class="gate-envelope" id="gateEnvelope">
+                <div class="envelope-flap"></div>
+                <div class="envelope-heart">
+                    <i class="fas fa-heart"></i>
+                </div>
+            </div>
+            <h1 class="gate-title">Wait a Second! 💕</h1>
+            <p class="gate-question">You can only enter if you are...</p>
+            <p class="gate-highlight">My Cute Little Baby Girl 🥰</p>
+            <div class="gate-buttons">
+                <button class="gate-btn gate-btn-yes" id="gateYesBtn">
+                    <i class="fas fa-heart"></i> Yes, That's Me!
+                </button>
+                <button class="gate-btn gate-btn-no" id="gateNoBtn">
+                    <i class="fas fa-times"></i> Nope
+                </button>
+            </div>
+            <div class="gate-love-message" id="gateLoveMessage">
+                <p>I knew it was you! 💖</p>
+                <p>Welcome, my love...</p>
+            </div>
+        </div>
+        <div class="floating-mini-hearts" id="floatingMiniHearts"></div>
+    </div>
+
+    <!-- Floating Hearts Background -->
+    <div class="hearts-container" id="heartsContainer"></div>
+    
+    <!-- Sparkle Cursor Effect -->
+    <div class="cursor-sparkle" id="cursorSparkle"></div>
+
+    <!-- Loading Screen -->
+    <div class="loading-screen" id="loadingScreen">
+        <div class="loading-heart">
+            <i class="fas fa-heart"></i>
+        </div>
+        <p class="loading-text">Loading Our Love Story...</p>
+    </div>
+
+    <!-- Music Toggle -->
+    <div class="music-toggle" id="musicToggle">
+        <i class="fas fa-music"></i>
+    </div>
+    <audio id="bgMusic" loop>
+        <source src="music/romantic-song.mp3" type="audio/mpeg">
+    </audio>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-brand">
+            <i class="fas fa-heart-pulse"></i>
+            <span>Our Love</span>
+        </div>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#feelings">My Feelings</a></li>
+            <li><a href="#memories">Memories</a></li>
+            <li><a href="#timeline">Our Timeline</a></li>
+            <li><a href="#gifts">Gifts</a></li>
+            <li><a href="#reasons">100 Reasons</a></li>
+        </ul>
+        <div class="hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <div class="hero-hearts">
+                <i class="fas fa-heart heart-1"></i>
+                <i class="fas fa-heart heart-2"></i>
+                <i class="fas fa-heart heart-3"></i>
+            </div>
+            <h1 class="hero-title">
+                <span class="title-line">Happy Valentine's Day</span>
+                <span class="title-name">My Love ❤️</span>
+            </h1>
+            <p class="hero-subtitle">Every moment with you is a beautiful memory</p>
+            <div class="hero-buttons">
+                <a href="#feelings" class="btn btn-primary">
+                    <i class="fas fa-heart"></i> Read My Heart
+                </a>
+                <a href="#memories" class="btn btn-secondary">
+                    <i class="fas fa-images"></i> Our Memories
+                </a>
+            </div>
+            <div class="countdown-container">
+                <h3>Time We've Been Together</h3>
+                <div class="countdown" id="countdown">
+                    <div class="time-block">
+                        <span id="days">000</span>
+                        <label>Days</label>
+                    </div>
+                    <div class="time-block">
+                        <span id="hours">00</span>
+                        <label>Hours</label>
+                    </div>
+                    <div class="time-block">
+                        <span id="minutes">00</span>
+                        <label>Minutes</label>
+                    </div>
+                    <div class="time-block">
+                        <span id="seconds">00</span>
+                        <label>Seconds</label>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <i class="fas fa-chevron-down"></i>
+        </div>
+    </section>
+
+    <!-- Feelings Section -->
+    <section id="feelings" class="feelings-section">
+        <div class="section-header">
+            <h2 class="section-title">
+                <i class="fas fa-heart"></i> My Feelings For You <i class="fas fa-heart"></i>
+            </h2>
+            <p class="section-subtitle">Words from the depths of my heart</p>
+        </div>
+        
+        <div class="love-letter-container">
+            <div class="love-letter">
+                <div class="letter-seal">
+                    <i class="fas fa-heart"></i>
+                </div>
+                <div class="letter-content">
+                    <p class="letter-greeting">My Dearest Love,</p>
+                    <p>Can you believe it? We knew each other since elementary school, walked the same hallways, breathed the same air - yet we never spoke a single word. The universe had bigger plans for us, saving the best for later.</p>
+                    <p>When I finally got to talk to you through my friend during our BTech days, something shifted inside me. I couldn't stop myself from messaging you every single day - and I still do. Even when you called me "bro" and my heart sank a little each time, I never gave up. How could I? Something about you kept pulling me closer.</p>
+                    <p>And then came that snap - just your face on my screen - and I was gone. Completely. Your beautiful face captured my heart in a way I had never experienced before. From that moment, I knew I wanted to be the one who takes care of you, the one who makes you smile when you're down, the one who reminds you how amazing you are when you feel demotivated.</p>
+                    <p>Those online movie nights? I barely watched the movies. I was too busy looking at you on my screen, finding you impossibly cute, falling deeper with every passing day. Days turned into weeks, weeks into months - but my love for you never faded. It only grew stronger.</p>
+                    <p>May 26, 2025. 10 PM. The moment we both confessed our feelings. My heart was racing so fast, I thought it would burst. But you said yes - YOU SAID YES! That was the beginning of the most beautiful chapter of my life.</p>
+                    <p>Seeing you for the first time in real life on July 13th was surreal. Even though it was awkward with all those people around us, just being near you made my heart complete. And that tuk-tuk ride from the railway station? Holding your hand for the first time, stealing that first kiss on your cheek - those few minutes felt like a beautiful dream. I want an endless ride just like that, with your hand in mine, for the rest of my life.</p>
+                    <p>You are my first thought in the morning, my last thought at night, and every thought in between. Thank you for choosing me, for loving me, for being my person.</p>
+                    <p class="letter-closing">Forever and always yours,</p>
+                    <p class="letter-signature">Your Love ❤️</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Love Quotes Carousel -->
+        <div class="quotes-carousel">
+            <div class="quote-card active">
+                <i class="fas fa-quote-left"></i>
+                <p>"You are the answer to every prayer I've ever said."</p>
+                <i class="fas fa-quote-right"></i>
+            </div>
+            <div class="quote-card">
+                <i class="fas fa-quote-left"></i>
+                <p>"In a room full of art, I'd still stare at you."</p>
+                <i class="fas fa-quote-right"></i>
+            </div>
+            <div class="quote-card">
+                <i class="fas fa-quote-left"></i>
+                <p>"My heart is and always will be yours."</p>
+                <i class="fas fa-quote-right"></i>
+            </div>
+            <div class="quote-card">
+                <i class="fas fa-quote-left"></i>
+                <p>"You're the reason I believe in love."</p>
+                <i class="fas fa-quote-right"></i>
+            </div>
+        </div>
+        <div class="carousel-dots">
+            <span class="dot active" data-index="0"></span>
+            <span class="dot" data-index="1"></span>
+            <span class="dot" data-index="2"></span>
+            <span class="dot" data-index="3"></span>
+        </div>
+    </section>
+
+    <!-- Memories Gallery Section -->
+    <section id="memories" class="memories-section">
+        <div class="section-header">
+            <h2 class="section-title">
+                <i class="fas fa-camera-retro"></i> Our Beautiful Memories <i class="fas fa-camera-retro"></i>
+            </h2>
+            <p class="section-subtitle">Every picture tells our story</p>
+        </div>
+
+        <div class="gallery-container">
+            <div class="gallery-grid">
+                <!-- Photo 1 -->
+                <div class="gallery-item" data-aos="fade-up">
+                    <div class="photo-frame">
+                        <img src="photos/photo1.jpg.jpeg" alt="Best Day of my Life 💕" style="width: 100%; height: 100%; object-fit: cover; position: absolute; top: 0; left: 0;">
+                        <div class="photo-overlay">
+                            <div class="overlay-content">
+                                <i class="fas fa-heart"></i>
+                                <p>Best Day of my Life 💕</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Photo 2 -->
+                <div class="gallery-item" data-aos="fade-up" data-aos-delay="100">
+                    <div class="photo-frame">
+                        <img src="photos/photo2.jpg.jpeg" alt="Best Day of my Life 💕" style="width: 100%; height: 100%; object-fit: cover; position: absolute; top: 0; left: 0;">
+                        <div class="photo-overlay">
+                            <div class="overlay-content">
+                                <i class="fas fa-heart"></i>
+                                <p>Best Day of my Life 💕</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Photo 3 -->
+                <div class="gallery-item large" data-aos="fade-up" data-aos-delay="200">
+                    <div class="photo-frame">
+                        <img src="photos/photo3.jpg.jpeg" alt="Best Day of my Life 💕" style="width: 100%; height: 100%; object-fit: cover; position: absolute; top: 0; left: 0;">
+                        <div class="photo-overlay">
+                            <div class="overlay-content">
+                                <i class="fas fa-heart"></i>
+                                <p>Best Day of my Life 💕</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Photo 4 -->
+                <div class="gallery-item" data-aos="fade-up" data-aos-delay="300">
+                    <div class="photo-frame">
+                        <img src="photos/photo4.jpg.jpeg" alt="Magical Tuk Tuk Ride 🛼" style="width: 100%; height: 100%; object-fit: cover; position: absolute; top: 0; left: 0;">
+                        <div class="photo-overlay">
+                            <div class="overlay-content">
+                                <i class="fas fa-heart"></i>
+                                <p>Magical Tuk Tuk Ride 🛼</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Photo 5 -->
+                <div class="gallery-item" data-aos="fade-up" data-aos-delay="400">
+                    <div class="photo-frame">
+                        <img src="photos/photo5.jpg.jpeg" alt="That Our First Pic 📸" style="width: 100%; height: 100%; object-fit: cover; position: absolute; top: 0; left: 0;">
+                        <div class="photo-overlay">
+                            <div class="overlay-content">
+                                <i class="fas fa-heart"></i>
+                                <p>That Our First Pic 📸</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Photo Lightbox -->
+        <div class="lightbox" id="lightbox">
+            <button class="lightbox-close"><i class="fas fa-times"></i></button>
+            <button class="lightbox-prev"><i class="fas fa-chevron-left"></i></button>
+            <button class="lightbox-next"><i class="fas fa-chevron-right"></i></button>
+            <div class="lightbox-content">
+                <img src="" alt="Memory" id="lightboxImg">
+                <p class="lightbox-caption" id="lightboxCaption"></p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Timeline Section -->
+    <section id="timeline" class="timeline-section">
+        <div class="section-header">
+            <h2 class="section-title">
+                <i class="fas fa-clock"></i> Our Love Story Timeline <i class="fas fa-clock"></i>
+            </h2>
+            <p class="section-subtitle">The beautiful journey we've shared</p>
+        </div>
+
+        <div class="timeline-container">
+            <div class="timeline-line"></div>
+            
+            <div class="timeline-item left">
+                <div class="timeline-content">
+                    <div class="timeline-icon">
+                        <i class="fas fa-school"></i>
+                    </div>
+                    <div class="timeline-date">Elementary School Days</div>
+                    <h3>Strangers In The Same World</h3>
+                    <p>We knew each other since elementary school, but never talked - not even once. Little did I know that years later, you'd become my entire world. ✨</p>
+                </div>
+            </div>
+
+            <div class="timeline-item right">
+                <div class="timeline-content">
+                    <div class="timeline-icon">
+                        <i class="fas fa-comments"></i>
+                    </div>
+                    <div class="timeline-date">2 Years After School - BTech Days</div>
+                    <h3>Our First Conversation</h3>
+                    <p>Through a friend, I finally got to talk to you for the first time. We shared our Instagram IDs and contacts, and from that day, I messaged you every single day - and I still do. 💬</p>
+                </div>
+            </div>
+
+            <div class="timeline-item left">
+                <div class="timeline-content">
+                    <div class="timeline-icon">
+                        <i class="fas fa-camera"></i>
+                    </div>
+                    <div class="timeline-date">That One Snap</div>
+                    <h3>The Moment I Fell For You</h3>
+                    <p>You sent a snap of your face on Snapchat, and that was the moment I almost completely fell for you. Your beautiful face captured my heart forever. Even when you called me "bro," I never gave up - I kept talking to you, complimenting you, and taking care of you whenever you felt down. 😍</p>
+                </div>
+            </div>
+
+            <div class="timeline-item right">
+                <div class="timeline-content">
+                    <div class="timeline-icon">
+                        <i class="fas fa-film"></i>
+                    </div>
+                    <div class="timeline-date">Our Online Movie Dates</div>
+                    <h3>Falling Deeper Every Day</h3>
+                    <p>Watching movies together online, I always found you so cute when I looked at you on my screen. Days passed, but my love for you never faded - it only grew stronger. 🎬💕</p>
+                </div>
+            </div>
+
+            <div class="timeline-item left">
+                <div class="timeline-content">
+                    <div class="timeline-icon">
+                        <i class="fas fa-heart"></i>
+                    </div>
+                    <div class="timeline-date">May 26, 2025 - 10 PM</div>
+                    <h3>We Confessed Our Love</h3>
+                    <p>At almost 10 PM, we both confessed our feelings to each other. That magical moment was the beginning of our beautiful journey together. My heart was racing, but I knew - you were the one. 💖</p>
+                </div>
+            </div>
+
+            <div class="timeline-item right">
+                <div class="timeline-content">
+                    <div class="timeline-icon">
+                        <i class="fas fa-eye"></i>
+                    </div>
+                    <div class="timeline-date">July 13, 2025</div>
+                    <h3>Seeing You For The First Time</h3>
+                    <p>Not on a screen - but in real life! We had never met outside before this day. It was a bit awkward with so many known people around us, and I couldn't talk to you much. But I treasured every second of that moment. 🥺💕</p>
+                </div>
+            </div>
+
+            <div class="timeline-item left">
+                <div class="timeline-content">
+                    <div class="timeline-icon">
+                        <i class="fas fa-mug-hot"></i>
+                    </div>
+                    <div class="timeline-date">Our Second Meeting</div>
+                    <h3>The Café By Your House</h3>
+                    <p>A short but sweet meeting at the café beside your house. Every moment with you, no matter how brief, feels like a treasure. ☕💕</p>
+                </div>
+            </div>
+
+            <div class="timeline-item right">
+                <div class="timeline-content">
+                    <div class="timeline-icon">
+                        <i class="fas fa-train"></i>
+                    </div>
+                    <div class="timeline-date">Our Third Meeting - Railway Station</div>
+                    <h3>The Most Magical Ride</h3>
+                    <p>I picked you up from the railway station when you returned from college and dropped you home. Those few minutes on the tuk-tuk were the best! We talked so much, held hands for the first time, and I even kissed you on your cheeks for the first time. Even though it was short, I enjoyed every second. I just want an endless ride like that - with you, for the rest of my life. 🛺💑💋</p>
+                </div>
+            </div>
+
+            <div class="timeline-item left">
+                <div class="timeline-content">
+                    <div class="timeline-icon">
+                        <i class="fas fa-infinity"></i>
+                    </div>
+                    <div class="timeline-date">Today & Forever</div>
+                    <h3>Our Never-Ending Story</h3>
+                    <p>From strangers in elementary school to the love of my life - our journey has been nothing short of a fairytale. And this is just the beginning, my love. Forever yours. 🚀💕</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gifts Section -->
+    <section id="gifts" class="gifts-section">
+        <div class="section-header">
+            <h2 class="section-title">
+                <i class="fas fa-gift"></i> Valentine's Gifts For You <i class="fas fa-gift"></i>
+            </h2>
+            <p class="section-subtitle">Because you deserve the world</p>
+        </div>
+
+        <div class="gifts-container">
+            <!-- Gift 1: Virtual Rose -->
+            <div class="gift-card" data-aos="zoom-in">
+                <div class="gift-icon rose-gift">
+                    <div class="rose">🌹</div>
+                </div>
+                <h3>A Rose That Never Fades</h3>
+                <p>Like my love for you, this rose will bloom forever in your heart.</p>
+                <button class="gift-btn" onclick="claimGift('rose')">
+                    <i class="fas fa-hand-holding-heart"></i> Claim Gift
+                </button>
+            </div>
+
+            <!-- Gift 2: Love Coupons -->
+            <div class="gift-card special" data-aos="zoom-in" data-aos-delay="100">
+                <div class="gift-badge">Special!</div>
+                <div class="gift-icon">
+                    <i class="fas fa-ticket-alt"></i>
+                </div>
+                <h3>Love Coupons Book</h3>
+                <p>Unlimited hugs, kisses, back rubs, breakfast in bed, and more!</p>
+                <button class="gift-btn" onclick="claimGift('coupons')">
+                    <i class="fas fa-gift"></i> Open Coupons
+                </button>
+            </div>
+
+            <!-- Gift 3: Star Named After Her -->
+            <div class="gift-card" data-aos="zoom-in" data-aos-delay="200">
+                <div class="gift-icon">
+                    <i class="fas fa-star"></i>
+                </div>
+                <h3>A Star Named After You</h3>
+                <p>Because you shine brighter than all the stars in the sky.</p>
+                <button class="gift-btn" onclick="claimGift('star')">
+                    <i class="fas fa-star-half-alt"></i> See Your Star
+                </button>
+            </div>
+
+            <!-- Gift 4: Promise Ring -->
+            <div class="gift-card" data-aos="zoom-in" data-aos-delay="300">
+                <div class="gift-icon ring-gift">
+                    <span class="ring">💍</span>
+                </div>
+                <h3>A Promise</h3>
+                <p>My promise to love you, cherish you, and stand by you forever.</p>
+                <button class="gift-btn" onclick="claimGift('promise')">
+                    <i class="fas fa-heart"></i> Read Promise
+                </button>
+            </div>
+
+            <!-- Gift 5: Date Jar -->
+            <div class="gift-card" data-aos="zoom-in" data-aos-delay="400">
+                <div class="gift-icon">
+                    <i class="fas fa-jar"></i>
+                </div>
+                <h3>50 Date Ideas Jar</h3>
+                <p>50 romantic date ideas for us to try together this year!</p>
+                <button class="gift-btn" onclick="claimGift('dates')">
+                    <i class="fas fa-random"></i> Pick A Date
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- 100 Reasons Section -->
+    <section id="reasons" class="reasons-section">
+        <div class="section-header">
+            <h2 class="section-title">
+                <i class="fas fa-heart"></i> 100 Reasons I Love You <i class="fas fa-heart"></i>
+            </h2>
+            <p class="section-subtitle">And there are millions more...</p>
+        </div>
+
+        <div class="reasons-container">
+            <div class="reasons-scroll" id="reasonsScroll">
+                <!-- Reasons will be loaded by JavaScript -->
+            </div>
+            <div class="reasons-controls">
+                <button class="reason-btn" id="prevReason"><i class="fas fa-chevron-left"></i></button>
+                <span id="reasonCounter">1 / 100</span>
+                <button class="reason-btn" id="nextReason"><i class="fas fa-chevron-right"></i></button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Interactive Heart Message -->
+    <section class="heart-message-section">
+        <div class="big-heart-container">
+            <div class="big-heart" id="bigHeart">
+                <i class="fas fa-heart"></i>
+                <span class="heart-text">Click Me!</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-hearts">
+                <i class="fas fa-heart"></i>
+                <i class="fas fa-heart"></i>
+                <i class="fas fa-heart"></i>
+            </div>
+            <h3>I Love You To The Moon And Back 🌙</h3>
+            <p>Made with all my love, just for you</p>
+            <p class="footer-date">Valentine's Day 2026 💕</p>
+            <div class="footer-signature">
+                Forever Yours ❤️
+            </div>
+        </div>
+    </footer>
+
+    <!-- Gift Modals -->
+    <div class="modal" id="giftModal">
+        <div class="modal-content">
+            <button class="modal-close" onclick="closeModal()"><i class="fas fa-times"></i></button>
+            <div class="modal-body" id="modalBody">
+                <!-- Dynamic content -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
+</body>
+</html>
